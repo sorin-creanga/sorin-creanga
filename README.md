@@ -3,7 +3,7 @@
 ## About Me
 - Currently studying BA(Hons) Data Science and Computing at University of London, Birkbeck College
 - BA in Marketing Administration
-- Email & CRM  Specialist @Cotswold Outdoor group
+- Aspiring Backend Developer
 - How to reach me: creanga.sorin@outlook.com
 
 ## Projects
