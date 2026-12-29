@@ -1,4 +1,4 @@
-# Hi, I'm Sorin
+## Hi, I'm Sorin
 
 ## About Me
 - Currently studying BA(Hons) Data Science and Computing at University of London, Birkbeck College
